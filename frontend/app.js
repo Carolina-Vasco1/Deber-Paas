@@ -4,7 +4,7 @@
 
 // ⚠️ IMPORTANT: Replace this URL with the URL of your backend deployed on Render
 // Example: 'https://poke-explorer-backend.onrender.com'
-const API_URL = 'http://localhost:5000'; // Change in production
+const API_URL = 'https://deber-paas.onrender.com'; // Change in production
 
 // ========================================
 // APPLICATION STATE

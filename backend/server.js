@@ -17,7 +17,7 @@ app.use(express.urlencoded({ extended: true }));
 
 // Ruta de prueba
 app.get('/', (req, res) => {
-  res.json({ message: 'Bienvenido a Poké-Explorador API' });
+  res.json({ message: 'Welcome to Poké-Explorer API' });
 });
 
 // Rutas
@@ -26,12 +26,12 @@ app.use('/api', apiRoutes);
 
 // Manejo de rutas no encontradas
 app.use((req, res) => {
-  res.status(404).json({ message: 'Ruta no encontrada' });
+  res.status(404).json({ message: 'Route not found' });
 });
 
 // Puerto
 const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
-  console.log(`Servidor corriendo en puerto ${PORT}`);
+  console.log(`Server running on port ${PORT}`);
 });

@@ -55,7 +55,7 @@ router.post('/login', async (req, res) => {
 
     // Validar datos
     if (!username || !password) {
-      return res.status(400).json({ message: 'Usuario y contraseña son obligatorios' });
+      return res.status(400).json({ message: 'Username and password are required.' });
     }
 
     // Buscar usuario
@@ -69,11 +69,11 @@ router.post('/login', async (req, res) => {
         token: generateToken(user._id)
       });
     } else {
-      res.status(401).json({ message: 'Credenciales inválidas' });
+      res.status(401).json({ message: 'Invalid credentials.' });
     }
   } catch (error) {
-    console.error('Error en login:', error);
-    res.status(500).json({ message: 'Error del servidor', error: error.message });
+    console.error('Login error:', error);
+    res.status(500).json({ message: 'Server error', error: error.message });
   }
 });
 
